@@ -1,0 +1,72 @@
+{
+  "walls": [
+    {
+      "id": "w1",
+      "name": "Traditional Mud Brick",
+      "k_value": 0.75,
+      "thickness_m": 0.3,
+      "cost_per_sqm": 500,
+      "eco_friendly_score": 9
+    },
+    {
+      "id": "w2",
+      "name": "AAC Blocks (Aerated Autoclaved Concrete)",
+      "k_value": 0.16,
+      "thickness_m": 0.2,
+      "cost_per_sqm": 850,
+      "eco_friendly_score": 7
+    },
+    {
+      "id": "w3",
+      "name": "Stone Masonry",
+      "k_value": 1.8,
+      "thickness_m": 0.4,
+      "cost_per_sqm": 1200,
+      "eco_friendly_score": 8
+    }
+  ],
+  "insulation": [
+    {
+      "id": "i1",
+      "name": "No Insulation",
+      "k_value": 0,
+      "thickness_m": 0,
+      "cost_per_sqm": 0,
+      "eco_friendly_score": 5
+    },
+    {
+      "id": "i2",
+      "name": "Rockwool Insulation",
+      "k_value": 0.035,
+      "thickness_m": 0.05,
+      "cost_per_sqm": 400,
+      "eco_friendly_score": 6
+    },
+    {
+      "id": "i3",
+      "name": "Sheep Wool (Local)",
+      "k_value": 0.038,
+      "thickness_m": 0.05,
+      "cost_per_sqm": 250,
+      "eco_friendly_score": 10
+    }
+  ],
+  "roofs": [
+    {
+      "id": "r1",
+      "name": "Corrugated Galvanized Iron (CGI) Sheet",
+      "k_value": 50,
+      "thickness_m": 0.005,
+      "cost_per_sqm": 350,
+      "eco_friendly_score": 4
+    },
+    {
+      "id": "r2",
+      "name": "Traditional Mud and Timber Roof",
+      "k_value": 0.6,
+      "thickness_m": 0.2,
+      "cost_per_sqm": 600,
+      "eco_friendly_score": 9
+    }
+  ]
+}

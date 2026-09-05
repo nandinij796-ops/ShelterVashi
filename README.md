@@ -1,4 +1,4 @@
-# Shutlawash
+# Sheetlawashi
 
 AI-assisted, climate-responsive shelter design and optimization platform for extreme environments, initially focused on Ladakh.
 

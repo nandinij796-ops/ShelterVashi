@@ -1,0 +1,52 @@
+[
+  {
+    "id": "leh",
+    "name": "Leh, Ladakh",
+    "lat": 34.1526,
+    "lon": 77.5771,
+    "elevation_m": 3524,
+    "winter_min_temp_c": -15.2,
+    "solar_irradiance_kwh": 5.4,
+    "description": "High altitude cold desert with extreme winter freezing and high solar potential."
+  },
+  {
+    "id": "dras",
+    "name": "Dras, Kargil",
+    "lat": 34.4327,
+    "lon": 75.7607,
+    "elevation_m": 3280,
+    "winter_min_temp_c": -28.5,
+    "solar_irradiance_kwh": 4.8,
+    "description": "Second coldest inhabited place on Earth. High thermal insulation mandatory."
+  },
+  {
+    "id": "spiti",
+    "name": "Spiti Valley, HP",
+    "lat": 32.2461,
+    "lon": 78.0349,
+    "elevation_m": 3800,
+    "winter_min_temp_c": -20.0,
+    "solar_irradiance_kwh": 5.1,
+    "description": "Cold mountain valley requiring heavy mud-timber thermal mass."
+  },
+  {
+    "id": "tawang",
+    "name": "Tawang, Arunachal Pradesh",
+    "lat": 27.5861,
+    "lon": 91.8594,
+    "elevation_m": 3048,
+    "winter_min_temp_c": -8.0,
+    "solar_irradiance_kwh": 4.2,
+    "description": "High altitude eastern Himalayan region with heavy snow and humidity."
+  },
+  {
+    "id": "siachen",
+    "name": "Siachen Base Camp",
+    "lat": 35.2000,
+    "lon": 77.2100,
+    "elevation_m": 3600,
+    "winter_min_temp_c": -35.0,
+    "solar_irradiance_kwh": 4.5,
+    "description": "Extreme defense deployment zone requiring maximum thermal R-value."
+  }
+]
