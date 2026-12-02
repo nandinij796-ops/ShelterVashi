@@ -14,7 +14,7 @@ export default function WizardPage() {
   const [wizardResult, setWizardResult] = useState<any>(null);
 
   useEffect(() => {
-    fetch("http://localhost:8000/api/locations")
+    fetch("/api/locations")
       .then((res) => res.json())
       .then((data) => {
         setLocations(data);
@@ -28,7 +28,7 @@ export default function WizardPage() {
     setLoading(true);
     try {
       // 1. Run Optimization
-      const optRes = await fetch("http://localhost:8000/api/optimize", {
+      const optRes = await fetch("/api/optimize", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -42,7 +42,7 @@ export default function WizardPage() {
       const best = optData.best_recommendation;
 
       // 2. Run ROI Calculation (comparing against uninsulated baseline heat loss ~ 4500W)
-      const roiRes = await fetch("http://localhost:8000/api/roi", {
+      const roiRes = await fetch("/api/roi", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

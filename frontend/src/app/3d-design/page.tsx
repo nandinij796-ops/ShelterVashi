@@ -42,7 +42,7 @@ export default function ThreeDDesignPage() {
     setAnsysLoading(true);
     setShowAnsysModal(true);
     try {
-      const res = await fetch("http://localhost:8000/api/ansys/validate", {
+      const res = await fetch("/api/ansys/validate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

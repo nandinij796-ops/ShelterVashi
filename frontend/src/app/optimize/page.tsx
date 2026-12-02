@@ -12,7 +12,7 @@ export default function OptimizePage() {
   const runOptimization = async () => {
     setLoading(true);
     try {
-      const res = await fetch("http://localhost:8000/api/optimize", {
+      const res = await fetch("/api/optimize", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
